@@ -7,15 +7,22 @@
 <meta name="description" content="Perguntas que todo mundo já fez, respondidas com fonte. Ciência, engenharia e IA em vídeos curtos.">
 <meta name="theme-color" content="#05080d">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ovictorlab">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="ovictorlab">
+<meta property="og:title" content="ovictorlab · como as coisas funcionam por dentro">
 <meta property="og:description" content="Perguntas que todo mundo já fez, respondidas com fonte.">
-<meta property="og:image" content="https://victorsodre.github.io/ovictorlab/assets/amazonas.jpg">
+<meta property="og:image" content="https://victorsodre.github.io/ovictorlab/assets/compartilhar.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Foto de Victor Sodré ao lado do nome ovictorlab">
 <meta property="og:url" content="https://victorsodre.github.io/ovictorlab/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://victorsodre.github.io/ovictorlab/">
 <link rel="icon" href="assets/perfil.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="assets/perfil.jpg">
+<link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+  @font-face { font-family: Manrope; src: url(assets/manrope.woff2) format('woff2'); font-weight: 200 800; font-display: swap; }
   :root {
     --fundo: #05080d; --cartao: #0c131c; --borda: #1b2836; --texto: #e8f1f8; --suave: #8ea3b6;
     --ciano: #38dcff; --verde: #3ef0a6; --brilho: rgba(56, 220, 255, .35);
@@ -58,26 +65,22 @@
   .virais a:hover img, .virais a:focus-visible img { border-color: var(--ciano); box-shadow: 0 0 16px rgba(56, 220, 255, .22); }
   .virais span { font-size: 12.5px; line-height: 1.3; color: var(--suave); text-align: center; }
   .mais { margin: 2px 0 0; text-align: center; font-size: 13px; }
-  .mais a { color: var(--ciano); text-decoration: none; }
+  .mais a { display: inline-block; padding: 10px 6px; color: var(--ciano); text-decoration: none; }
   .mais a:hover { text-decoration: underline; }
-  footer { margin-top: 34px; text-align: center; color: #5f7487; font-size: 12px; line-height: 1.6; }
+  footer { margin-top: 34px; text-align: center; color: var(--suave); font-size: 12px; line-height: 1.6; }
   footer p { margin: 0; }
 </style>
 </head>
 <body>
 <main>
   <header>
-    <img class="foto" src="assets/perfil.jpg" alt="Foto de perfil do ovictorlab" width="104" height="104">
+    <img class="foto" src="assets/perfil.jpg" alt="Victor Sodré, do ovictorlab" width="104" height="104">
     <h1>o<span>victor</span>lab</h1>
     <p class="lema">Perguntas que todo mundo já fez, respondidas com fonte. Ciência, engenharia e IA.</p>
   </header>
 
   <nav class="botoes" aria-label="Links do ovictorlab">
-    <a class="botao principal" href="https://whatsapp.com/channel/0029Vb8yvLDBVJl6MDe9kL2t" rel="noopener">
-      <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#25d366" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/><path fill="#05080d" d="M16.9 14.3c-.2.6-1.2 1.2-1.7 1.2-.4.1-1 .1-1.6-.1a14 14 0 0 1-1.5-.6 11.5 11.5 0 0 1-4.4-3.9c-.3-.5-.9-1.3-.9-2.5s.6-1.8.9-2.1c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1.9 2 1.2 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.8.8c.3.1.4.2.5.3.1.2.1.7-.1 1.3z"/></svg></span>
-      <span class="txt"><b>Curiosidade do dia no WhatsApp</b><small>Entre no canal: um vídeo novo por dia</small></span>
-    </a>
-    <a class="botao" href="https://ovictorlab.com/" rel="noopener">
+    <a class="botao principal" href="https://ovictorlab.com/" rel="noopener">
       <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><g fill="none" stroke="#38dcff" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 2.6 4.2 5.6 4.2 9s-1.200 6.400-4.200 9c-3-2.600-4.200-5.600-4.200-9S9 5.600 12 3z"/></g></svg></span>
       <span class="txt"><b>ovictorlab.com</b><small>Vídeos com fontes, peças em 3D e código</small></span>
     </a>
@@ -85,21 +88,17 @@
       <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#ff3b3b" d="M23 12s0-3.6-.46-5.33a2.78 2.78 0 0 0-1.96-1.96C18.85 4.25 12 4.25 12 4.25s-6.85 0-8.58.46A2.78 2.78 0 0 0 1.46 6.67C1 8.4 1 12 1 12s0 3.6.46 5.33a2.78 2.78 0 0 0 1.96 1.96c1.73.46 8.58.46 8.58.46s6.85 0 8.58-.46a2.78 2.78 0 0 0 1.96-1.96C23 15.6 23 12 23 12z"/><path fill="#05080d" d="M9.75 15.5v-7l6 3.5z"/></svg></span>
       <span class="txt"><b>Vídeos longos no YouTube</b><small>Voyager, Starlink, pontes, navios</small></span>
     </a>
-    <a class="botao" href="https://www.tiktok.com/@ovictorlab" rel="noopener">
-      <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#e8f1f8" d="M16.6 3c.4 2.2 1.9 3.8 4.1 4v3.1a7.6 7.6 0 0 1-4.1-1.3v6.6A6 6 0 1 1 10.6 9.4v3.2a2.8 2.8 0 1 0 2.8 2.8V3h3.2z"/></svg></span>
-      <span class="txt"><b>TikTok</b><small>Os mesmos vídeos, um por vez</small></span>
-    </a>
-    <a class="botao" href="https://ig.me/m/ovictorlab" rel="noopener">
+    <a class="botao" href="https://ovictorlab.com/marcas" rel="noopener">
       <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="#38dcff" stroke-width="2" stroke-linejoin="round" d="M4 5h16v11H8l-4 4z"/></svg></span>
-      <span class="txt"><b>Parcerias e imprensa</b><small>Fale por mensagem no Instagram</small></span>
+      <span class="txt"><b>Parcerias e imprensa</b><small>Números do canal, formatos e contato</small></span>
     </a>
   </nav>
 
   <h2>Os mais vistos</h2>
   <section class="virais" aria-label="Vídeos mais vistos">
-    <a href="https://www.instagram.com/reel/DeNhjYVKQOm/" rel="noopener"><img src="assets/amazonas.jpg" alt="Capa: fundo do Amazonas" loading="lazy" width="360" height="640"><span>O fundo do Amazonas</span></a>
-    <a href="https://www.instagram.com/reel/DeJ2_AOKGiG/" rel="noopener"><img src="assets/voyager.jpg" alt="Capa: a barreira do sistema solar" loading="lazy" width="360" height="640"><span>Dá pra sair do sistema solar?</span></a>
-    <a href="https://www.instagram.com/reel/DeP2muFgQ2x/" rel="noopener"><img src="assets/soldados.jpg" alt="Capa: por que lutavam em fila" loading="lazy" width="360" height="640"><span>Por que lutavam em fila?</span></a>
+    <a href="https://www.instagram.com/reel/DglhxAWSDgi/" rel="noopener"><img src="assets/congo.webp" alt="Capa: Congo ou Amazonas" loading="lazy" decoding="async" width="432" height="768"><span>Congo ou Amazonas: qual é o maior rio?</span></a>
+    <a href="https://www.instagram.com/reel/DeNhjYVKQOm/" rel="noopener"><img src="assets/amazonas.webp" alt="Capa: o fundo do rio Amazonas" loading="lazy" decoding="async" width="432" height="768"><span>O fundo do Amazonas</span></a>
+    <a href="https://www.instagram.com/reel/DeUKErfjT0-/" rel="noopener"><img src="assets/radar.webp" alt="Capa: o radar de trânsito" loading="lazy" decoding="async" width="432" height="768"><span>Como o radar lê a placa do carro?</span></a>
   </section>
 
   <h2>Experimente em 3D</h2>
@@ -121,22 +120,22 @@
 
   <h2>Indicações</h2>
   <nav class="botoes" aria-label="Links de indicação">
-    <a class="botao" href="https://starlink.com/?referral=RC-DF-15120122-24602-74" rel="noopener">
+    <a class="botao" href="https://starlink.com/br?referral=RC-DF-15120122-24602-74" rel="noopener sponsored">
       <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="none" stroke="#e8f1f8" stroke-width="2" stroke-linecap="round" d="M4 10a12 12 0 0 1 16 0M7 13.5a8 8 0 0 1 10 0M10 17a3.5 3.5 0 0 1 4 0"/><circle cx="12" cy="20" r="1.3" fill="#e8f1f8"/></svg></span>
-      <span class="txt"><b>Starlink com um mês grátis</b><small>Link de indicação: assinando por aqui, nós dois ganhamos</small></span>
+      <span class="txt"><b>Starlink com R$ 100 de volta</b><small>Link de indicação: em dinheiro ou crédito, e eu também ganho</small></span>
     </a>
     <a class="botao" href="https://meli.la/1A7J191" rel="noopener sponsored">
       <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3" fill="none" stroke="#e8f1f8" stroke-width="2"/><path fill="none" stroke="#38dcff" stroke-width="2" stroke-linecap="round" d="M8 15h8M12 7v4"/></svg></span>
       <span class="txt"><b>A air fryer do vídeo</b><small>Mondial 4 L, a que eu recomendo · link de afiliado</small></span>
     </a>
-    <a class="botao" href="https://meli.la/2FhoMLE" rel="noopener">
+    <a class="botao" href="https://meli.la/2FhoMLE" rel="noopener sponsored">
       <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="#ffe600" d="M12 4c5.5 0 10 2.9 10 6.5S17.5 17 12 17 2 14.1 2 10.5 6.5 4 12 4z"/><path fill="none" stroke="#05080d" stroke-width="1.6" d="M6 10.5c2-2.5 4.5-2.5 6 0s4 2.5 6 0"/></svg></span>
       <span class="txt"><b>O que aparece nos vídeos</b><small>Lista no Mercado Livre, links de afiliado</small></span>
     </a>
   </nav>
 
   <footer>
-    <p>Narração com a voz do Victor, clonada por IA · desenhos feitos por código · fontes em cada post</p>
+    <p>Narração com a voz do Victor, clonada por IA · ilustrações e animações também feitas com IA · fontes em cada post</p>
     <p>© 2026 ovictorlab</p>
   </footer>
 </main>
